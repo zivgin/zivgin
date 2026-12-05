@@ -2,6 +2,8 @@
 
 Product leader and hands-on builder, based in Dubai. I build AI products at work and run my own smart home on Home Assistant, where I also contribute upstream.
 
+**Maintaining:** [py-nightscout](https://github.com/marciogranzotto/py-nightscout), the Python client for the Nightscout diabetes data API, used by the Home Assistant Nightscout integration.
+
 **Home Assistant:** 14 merged PRs to core and docs, plus code review and real-device testing for other contributors.
 
 Some of my merged work:
